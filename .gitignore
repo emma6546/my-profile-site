@@ -1,5 +1,5 @@
 # Claude Code 설정
-.claude/
+.claude/settings.local.json
 
 # OS 관련 파일
 .DS_Store
