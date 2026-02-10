@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HyoSeok Ko | ML Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: {
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6, #10b981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .gradient-border {
+            border-image: linear-gradient(135deg, #3b82f6, #8b5cf6, #10b981) 1;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6, #10b981);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(139, 92, 246, 0.3), 0 0 20px rgba(59, 130, 246, 0.15);
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-gray-200 font-sans">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-2xl md:text-3xl font-bold gradient-text">HyoSeok Ko</a>
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex gap-8 text-lg">
+                <a href="#about" class="hover:text-purple-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-purple-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-purple-400 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-purple-400 transition-colors">Contact</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-gray-200 focus:outline-none">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menuIcon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <nav id="mobileMenu" class="hidden md:hidden bg-[#1e293b]/95 backdrop-blur-sm border-t border-gray-700">
+            <div class="flex flex-col px-6 py-4 gap-4">
+                <a href="#about" class="hover:text-purple-400 transition-colors mobile-link">About</a>
+                <a href="#skills" class="hover:text-purple-400 transition-colors mobile-link">Skills</a>
+                <a href="#projects" class="hover:text-purple-400 transition-colors mobile-link">Projects</a>
+                <a href="#contact" class="hover:text-purple-400 transition-colors mobile-link">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center px-6 pt-20">
+        <div class="text-center max-w-3xl">
+            <p class="text-purple-400 text-lg mb-4 fade-in">안녕하세요, 저는</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 fade-in">
+                <span class="gradient-text">HyoSeok Ko</span>
+            </h1>
+            <h2 class="text-2xl md:text-3xl text-gray-400 mb-6 fade-in">ML Developer</h2>
+            <p class="text-lg text-gray-400 mb-10 fade-in">사업 관리부터 개발까지 모두 가능한 개발자</p>
+            <div class="flex gap-4 justify-center fade-in">
+                <a href="#contact" class="gradient-bg text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                    Contact Me
+                </a>
+                <a href="#projects" class="border border-purple-500 text-purple-400 px-8 py-3 rounded-full font-semibold hover:bg-purple-500/10 transition-colors">
+                    Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 bg-[#1e293b]/40">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 fade-in">
+                <span class="gradient-text">About Me</span>
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Profile Image Placeholder -->
+                <div class="flex justify-center fade-in">
+                    <div class="w-64 h-64 rounded-full bg-[#1e293b] border-2 border-purple-500/30 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-purple-500/50" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+                        </svg>
+                    </div>
+                </div>
+                <!-- About Text -->
+                <div class="fade-in">
+                    <h3 class="text-2xl font-semibold mb-4">ML 개발자 고효석입니다</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        사업 관리부터 개발까지 모두 가능한 개발자입니다.
+                        머신러닝과 데이터 분석을 기반으로 실질적인 비즈니스 가치를
+                        만들어내는 것에 관심이 있습니다.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed">
+                        기술적 역량과 비즈니스 이해력을 겸비하여
+                        프로젝트의 기획부터 개발, 운영까지
+                        전 과정을 아우르는 개발자를 지향합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 bg-[#1e293b]/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 fade-in">
+                <span class="gradient-text">Skills</span>
+            </h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Skill Card 1 -->
+                <div class="bg-[#1e293b] rounded-xl p-6 text-center card-hover border border-gray-700/50 hover:border-blue-500/50 fade-in">
+                    <div class="text-4xl mb-3">🐍</div>
+                    <h3 class="font-semibold text-lg">Python</h3>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="bg-[#1e293b] rounded-xl p-6 text-center card-hover border border-gray-700/50 hover:border-purple-500/50 fade-in">
+                    <div class="text-4xl mb-3">🧪</div>
+                    <h3 class="font-semibold text-lg">Test</h3>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="bg-[#1e293b] rounded-xl p-6 text-center card-hover border border-gray-700/50 hover:border-green-500/50 fade-in">
+                    <div class="text-4xl mb-3">🧪</div>
+                    <h3 class="font-semibold text-lg">Test</h3>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="bg-[#1e293b] rounded-xl p-6 text-center card-hover border border-gray-700/50 hover:border-blue-500/50 fade-in">
+                    <div class="text-4xl mb-3">🧪</div>
+                    <h3 class="font-semibold text-lg">Test</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 fade-in">
+                <span class="gradient-text">Projects</span>
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-[#1e293b] rounded-xl overflow-hidden card-hover border border-gray-700/50 hover:border-purple-500/30 fade-in">
+                    <div class="h-48 bg-gradient-to-br from-blue-500/20 to-purple-500/20 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-purple-400/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Project 1</h3>
+                        <p class="text-gray-400 text-sm mb-4">프로젝트 설명이 들어갈 자리입니다. 실제 프로젝트로 교체해주세요.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full">Python</span>
+                            <span class="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full">ML</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-sm text-purple-400 hover:text-purple-300 transition-colors">GitHub →</a>
+                            <a href="#" class="text-sm text-green-400 hover:text-green-300 transition-colors">Demo →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="bg-[#1e293b] rounded-xl overflow-hidden card-hover border border-gray-700/50 hover:border-green-500/30 fade-in">
+                    <div class="h-48 bg-gradient-to-br from-purple-500/20 to-green-500/20 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-green-400/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2 1 3 3 3h10c2 0 3-1 3-3V7c0-2-1-3-3-3H7C5 4 4 5 4 7zm4 0h8m-8 4h8m-8 4h4"/>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Project 2</h3>
+                        <p class="text-gray-400 text-sm mb-4">프로젝트 설명이 들어갈 자리입니다. 실제 프로젝트로 교체해주세요.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-green-500/20 text-green-300 px-3 py-1 rounded-full">Data</span>
+                            <span class="text-xs bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full">API</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-sm text-purple-400 hover:text-purple-300 transition-colors">GitHub →</a>
+                            <a href="#" class="text-sm text-green-400 hover:text-green-300 transition-colors">Demo →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="bg-[#1e293b] rounded-xl overflow-hidden card-hover border border-gray-700/50 hover:border-blue-500/30 fade-in">
+                    <div class="h-48 bg-gradient-to-br from-green-500/20 to-blue-500/20 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-blue-400/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Project 3</h3>
+                        <p class="text-gray-400 text-sm mb-4">프로젝트 설명이 들어갈 자리입니다. 실제 프로젝트로 교체해주세요.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full">Deep Learning</span>
+                            <span class="text-xs bg-green-500/20 text-green-300 px-3 py-1 rounded-full">TensorFlow</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-sm text-purple-400 hover:text-purple-300 transition-colors">GitHub →</a>
+                            <a href="#" class="text-sm text-green-400 hover:text-green-300 transition-colors">Demo →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 px-6 bg-[#1e293b]/50">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-10 fade-in">
+                <span class="gradient-text">Contact</span>
+            </h2>
+            <p class="text-gray-400 mb-16 fade-in">프로젝트 협업이나 문의사항이 있으시면 언제든 연락해주세요.</p>
+            <a href="mailto:emma6546@naver.com" class="inline-flex items-center gap-5 gradient-bg text-white px-12 py-5 rounded-full font-semibold hover:opacity-90 transition-opacity fade-in">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+                emma6546@naver.com
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 px-6 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto text-center text-gray-500 text-sm">
+            <p>&copy; 2026 HyoSeok Ko. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('bg-[#0f172a]/90', 'backdrop-blur-md', 'shadow-lg');
+            } else {
+                header.classList.remove('bg-[#0f172a]/90', 'backdrop-blur-md', 'shadow-lg');
+            }
+        });
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            menuIcon.setAttribute('d', isOpen
+                ? 'M6 18L18 6M6 6l12 12'
+                : 'M4 6h16M4 12h16M4 18h16'
+            );
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            });
+        });
+
+        // Scroll fade-in animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
